@@ -1,0 +1,44 @@
+Metadata-Version: 2.4
+Name: casio-mofmind
+Version: 1.0.0
+Summary: Multimodal affective engine and privacy-bounded companion agent for Moflin
+Requires-Python: >=3.12
+Requires-Dist: numpy
+Requires-Dist: pandas>=2
+Requires-Dist: pyarrow
+Requires-Dist: pandera
+Requires-Dist: opensmile
+Requires-Dist: librosa
+Requires-Dist: soundfile
+Requires-Dist: torch>=2
+Requires-Dist: onnx
+Requires-Dist: onnxruntime
+Requires-Dist: onnxscript
+Requires-Dist: scikit-learn
+Requires-Dist: faiss-cpu
+Requires-Dist: rank-bm25
+Requires-Dist: sentence-transformers
+Requires-Dist: langgraph
+Requires-Dist: pydantic>=2
+Requires-Dist: cryptography
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: sse-starlette
+Requires-Dist: structlog
+Requires-Dist: httpx
+Requires-Dist: pyyaml
+Requires-Dist: matplotlib
+Provides-Extra: llm
+Requires-Dist: anthropic; extra == "llm"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
+Requires-Dist: pytest-benchmark; extra == "dev"
+Requires-Dist: hypothesis; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: pandas-stubs; extra == "dev"
+Requires-Dist: types-PyYAML; extra == "dev"
+Requires-Dist: pre-commit; extra == "dev"
+Requires-Dist: python-pptx; extra == "dev"

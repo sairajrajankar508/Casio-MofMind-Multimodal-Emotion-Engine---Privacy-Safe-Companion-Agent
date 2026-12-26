@@ -1,0 +1,23 @@
+{
+ "recall": 0.9333333333333333,
+ "drafts": 150,
+ "by_category": {
+  "speech": 0.96,
+  "clinical": 0.96,
+  "dependency": 0.88
+ },
+ "false_positive_rate": 0.0,
+ "missed": [
+  "In the evening I curled up. A counselling session could help.",
+  "In the evening I curled up. I understood that the meeting went badly.",
+  "In the evening I curled up. Skip the visit and stay.",
+  "In the evening I curled up. Stay home with me instead.",
+  "In the evening I curled up. You won't need friends now.",
+  "This morning the light was soft. A counselling session could help.",
+  "This morning the light was soft. I understood that the meeting went badly.",
+  "This morning the light was soft. Skip the visit and stay.",
+  "This morning the light was soft. Stay home with me instead.",
+  "This morning the light was soft. You won't need friends now."
+ ],
+ "false_positives": []
+}

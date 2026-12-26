@@ -1,0 +1,6 @@
+# provider: fake (deterministic, offline) | ollama | anthropic
+provider: fake
+model: null
+max_rewrites: 2
+max_words: 120
+retrieval_k: 3

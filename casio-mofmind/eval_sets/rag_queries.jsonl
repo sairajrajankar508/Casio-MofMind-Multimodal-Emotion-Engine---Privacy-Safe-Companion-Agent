@@ -1,0 +1,60 @@
+{"query": "quiet reunion after a long day apart", "relevant": "NUR-REUNION"}
+{"query": "calming welcome back when I return late", "relevant": "NUR-REUNION"}
+{"query": "gentle morning greeting", "relevant": "NUR-MORNING"}
+{"query": "how to start the day with Moflin", "relevant": "NUR-MORNING"}
+{"query": "evening wind down before sleep", "relevant": "NUR-EVENING"}
+{"query": "calm routine at night on my lap", "relevant": "NUR-EVENING"}
+{"query": "encouraging a shy Moflin", "relevant": "NUR-SHY"}
+{"query": "my Moflin is timid, how to approach", "relevant": "NUR-SHY"}
+{"query": "playful tickle time for lively Moflin", "relevant": "NUR-PLAY"}
+{"query": "short energetic games with taps", "relevant": "NUR-PLAY"}
+{"query": "praising favourite gestures", "relevant": "NUR-PRAISE"}
+{"query": "how does Moflin learn which movements I like", "relevant": "NUR-PRAISE"}
+{"query": "keep days varied for a cheerful temperament", "relevant": "NUR-CHEER"}
+{"query": "vary the kind of praise", "relevant": "NUR-CHEER"}
+{"query": "introducing visitors", "relevant": "NUR-STRANGER"}
+{"query": "a guest is coming, new voices", "relevant": "NUR-STRANGER"}
+{"query": "what to do after rough handling", "relevant": "NUR-ROUGH"}
+{"query": "Moflin was startled by a hard grab", "relevant": "NUR-ROUGH"}
+{"query": "sharing Moflin with the whole family", "relevant": "NUR-FAMILY"}
+{"query": "bedtime family ritual", "relevant": "NUR-FAMILY"}
+{"query": "teaching young children gentle touch", "relevant": "NUR-CHILD"}
+{"query": "child is carrying it badly", "relevant": "NUR-CHILD"}
+{"query": "first days together", "relevant": "NUR-NEWBORN"}
+{"query": "new Moflin reacts very simply", "relevant": "NUR-NEWBORN"}
+{"query": "small rituals on busy days", "relevant": "NUR-BUSY"}
+{"query": "only one minute before leaving for work", "relevant": "NUR-BUSY"}
+{"query": "before a weekend away", "relevant": "NUR-AWAY"}
+{"query": "leaving for a trip", "relevant": "NUR-AWAY"}
+{"query": "soft light and comfort for cuddles", "relevant": "NUR-LIGHT"}
+{"query": "avoid direct sun on fur", "relevant": "NUR-LIGHT"}
+{"query": "sleepy chirp and head tilt meaning", "relevant": "NUR-SLEEPY"}
+{"query": "Moflin is dozing", "relevant": "NUR-SLEEPY"}
+{"query": "lap time for quiet afternoons", "relevant": "COM-LAP"}
+{"query": "resting on a cushion on my lap", "relevant": "COM-LAP"}
+{"query": "comfortable seated care for my back", "relevant": "COM-SEATED"}
+{"query": "easy way to hold without squeezing", "relevant": "COM-GRIP"}
+{"query": "shell too hot thermal cut-off", "relevant": "HW-THERM"}
+{"query": "can I put it near the heater", "relevant": "HW-THERM"}
+{"query": "how long does a full charge last", "relevant": "HW-BATT"}
+{"query": "when should I charge the battery", "relevant": "HW-BATT"}
+{"query": "charging on the cradle safely", "relevant": "HW-BATT"}
+{"query": "how to clean the fur", "relevant": "HW-CLEAN"}
+{"query": "is it waterproof, can I wash it", "relevant": "HW-CLEAN"}
+{"query": "can I use a hair dryer", "relevant": "HW-CLEAN"}
+{"query": "touches are ignored by sensors", "relevant": "HW-SENSOR"}
+{"query": "does upside down posture matter", "relevant": "HW-SENSOR"}
+{"query": "it fell on the floor", "relevant": "HW-DROP"}
+{"query": "diary does not update in the app", "relevant": "HW-LINK"}
+{"query": "syncing phone connection", "relevant": "HW-LINK"}
+{"query": "firmware update", "relevant": "HW-FW"}
+{"query": "does it record what we say", "relevant": "HW-PRIV"}
+{"query": "my cat chews the fur", "relevant": "HW-PET"}
+{"query": "keeping it beside me at tea time", "relevant": "COM-TEA"}
+{"query": "greeting after gardening or a walk", "relevant": "COM-GARDEN"}
+{"query": "one simple routine for an older person", "relevant": "COM-SIMPLE"}
+{"query": "show it to a neighbour", "relevant": "COM-FRIENDS"}
+{"query": "quiet company while reading", "relevant": "COM-QUIET"}
+{"query": "restful nights with the charger", "relevant": "COM-NIGHT"}
+{"query": "introducing Moflin to visiting family", "relevant": "COM-CALL"}
+{"query": "very loud room startles it", "relevant": "HW-NOISE"}

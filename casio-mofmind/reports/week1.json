@@ -1,0 +1,21 @@
+{
+ "captures": 7805,
+ "clips": 7442,
+ "speakers": 91,
+ "events": 207830,
+ "episodes": 154294,
+ "triplets": 236608,
+ "same_sex_age_share": 0.7001961049499594,
+ "difficulty": {
+  "semi_hard": 0.3813,
+  "hard": 0.3543,
+  "easy": 0.2644
+ },
+ "events_mb_object": 28.94884490966797,
+ "events_mb_category": 6.961841583251953,
+ "splits": {
+  "train": 61,
+  "test": 15,
+  "val": 15
+ }
+}

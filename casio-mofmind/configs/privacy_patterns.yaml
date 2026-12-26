@@ -1,0 +1,7 @@
+forbidden_fields: [transcript, transcription, text, words, audio, utterance, speech, waveform, sentence]
+value_patterns:
+  - '["“”][^"“”]{2,}["“”]'
+  - '\b(you|he|she|they|someone|owner)\s+(said|told|asked|whispered|shouted|mentioned|replied)\b'
+  - '\b(transcript|recording|recorded)\b'
+  - '\.(wav|mp3|flac|ogg|m4a)\b'
+  - '^data:audio/'

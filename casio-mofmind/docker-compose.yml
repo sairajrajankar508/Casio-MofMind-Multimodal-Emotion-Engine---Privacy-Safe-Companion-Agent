@@ -1,0 +1,12 @@
+# Cloud service plus a device emulator that replays one held-out household.
+# Requires a trained model and feature store on the host (make data triplets train export).
+services:
+  cloud:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["./artifacts:/app/artifacts:ro"]
+  device:
+    build: .
+    depends_on: [cloud]
+    command: ["python", "-m", "mofmind.cli", "demo", "--url", "http://cloud:8000"]
+    volumes: ["./artifacts:/app/artifacts:ro", "./data/store:/app/data/store:ro"]

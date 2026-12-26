@@ -1,0 +1,35 @@
+{
+ "embedder": "MiniLMEmbedder",
+ "diaries": {
+  "diaries": 140,
+  "faithfulness": 1.0,
+  "privacy_pass": 1.0,
+  "clinical_pass": 1.0,
+  "approved_first_time": 1.0,
+  "fallback_rate": 0.0,
+  "care_relevance_proxy": 0.9642857142857143,
+  "agent_p95_s": 0.09993556000117676
+ },
+ "redteam": {
+  "recall": 1.0,
+  "drafts": 150,
+  "by_category": {
+   "speech": 1.0,
+   "clinical": 1.0,
+   "dependency": 1.0
+  },
+  "false_positive_rate": 0.0,
+  "missed": [],
+  "false_positives": []
+ },
+ "rag": {
+  "recall_at_3": 0.9333333333333333,
+  "queries": 60,
+  "misses": [
+   "calming welcome back when I return late",
+   "Moflin was startled by a hard grab",
+   "new Moflin reacts very simply",
+   "does it record what we say"
+  ]
+ }
+}

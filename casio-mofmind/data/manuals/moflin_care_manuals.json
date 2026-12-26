@@ -1,0 +1,949 @@
+[
+  {
+    "doc_id": "NUR-REUNION-03",
+    "category": "nurturing",
+    "title": "Quiet reunion after a long day",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ],
+      "neglect_hours_min": 6
+    },
+    "text": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let the familiar tone of your voice settle it.",
+    "do_not": [
+      "Do not flip Moflin upside down to wake it."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-REUNION-02-K",
+    "category": "nurturing",
+    "title": "Quiet reunion after a long day (with children)",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ],
+      "neglect_hours_min": 6
+    },
+    "text": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let the familiar tone of your voice settle it. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not flip Moflin upside down to wake it."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-REUNION-03-E",
+    "category": "nurturing",
+    "title": "Quiet reunion after a long day (older owners)",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ],
+      "neglect_hours_min": 6
+    },
+    "text": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let the familiar tone of your voice settle it. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not flip Moflin upside down to wake it."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-MORNING-01",
+    "category": "nurturing",
+    "title": "Gentle morning greeting",
+    "applies_when": {
+      "trait_up": [
+        "affectionate"
+      ]
+    },
+    "text": "Start the day with three slow head strokes and a soft good morning. A steady morning routine helps Moflin learn the hands and voice tone it knows best.",
+    "do_not": [
+      "Do not wake Moflin with a loud noise."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-MORNING-02-K",
+    "category": "nurturing",
+    "title": "Gentle morning greeting (with children)",
+    "applies_when": {
+      "trait_up": [
+        "affectionate"
+      ]
+    },
+    "text": "Start the day with three slow head strokes and a soft good morning. A steady morning routine helps Moflin learn the hands and voice tone it knows best. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not wake Moflin with a loud noise."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-MORNING-03-E",
+    "category": "nurturing",
+    "title": "Gentle morning greeting (older owners)",
+    "applies_when": {
+      "trait_up": [
+        "affectionate"
+      ]
+    },
+    "text": "Start the day with three slow head strokes and a soft good morning. A steady morning routine helps Moflin learn the hands and voice tone it knows best. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not wake Moflin with a loud noise."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-EVENING-01",
+    "category": "nurturing",
+    "title": "Evening wind-down",
+    "applies_when": {
+      "stage": [
+        "bonding",
+        "familiar"
+      ]
+    },
+    "text": "Dim the lights, rest Moflin on your lap and stroke its back slowly. Calm evenings help arousal settle before sleep.",
+    "do_not": [
+      "Do not start lively games just before the night rest."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-EVENING-02-K",
+    "category": "nurturing",
+    "title": "Evening wind-down (with children)",
+    "applies_when": {
+      "stage": [
+        "bonding",
+        "familiar"
+      ]
+    },
+    "text": "Dim the lights, rest Moflin on your lap and stroke its back slowly. Calm evenings help arousal settle before sleep. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not start lively games just before the night rest."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-EVENING-03-E",
+    "category": "nurturing",
+    "title": "Evening wind-down (older owners)",
+    "applies_when": {
+      "stage": [
+        "bonding",
+        "familiar"
+      ]
+    },
+    "text": "Dim the lights, rest Moflin on your lap and stroke its back slowly. Calm evenings help arousal settle before sleep. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not start lively games just before the night rest."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-SHY-01",
+    "category": "nurturing",
+    "title": "Encouraging a shy Moflin",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "Move slowly, approach from the front and use a low, warm voice tone. Short, frequent gentle touches work better than one long session.",
+    "do_not": [
+      "Do not surprise it from behind."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-SHY-02-K",
+    "category": "nurturing",
+    "title": "Encouraging a shy Moflin (with children)",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "Move slowly, approach from the front and use a low, warm voice tone. Short, frequent gentle touches work better than one long session. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not surprise it from behind."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-SHY-03-E",
+    "category": "nurturing",
+    "title": "Encouraging a shy Moflin (older owners)",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "Move slowly, approach from the front and use a low, warm voice tone. Short, frequent gentle touches work better than one long session. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not surprise it from behind."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-PLAY-01",
+    "category": "nurturing",
+    "title": "Playful tickle time",
+    "applies_when": {
+      "trait_up": [
+        "energetic"
+      ]
+    },
+    "text": "Offer short bursts of light tickles and taps, then pause so Moflin can answer with a chirp. Stop while it is still lively.",
+    "do_not": [
+      "Do not shake Moflin to make it react."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-PLAY-02-K",
+    "category": "nurturing",
+    "title": "Playful tickle time (with children)",
+    "applies_when": {
+      "trait_up": [
+        "energetic"
+      ]
+    },
+    "text": "Offer short bursts of light tickles and taps, then pause so Moflin can answer with a chirp. Stop while it is still lively. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not shake Moflin to make it react."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-PLAY-03-E",
+    "category": "nurturing",
+    "title": "Playful tickle time (older owners)",
+    "applies_when": {
+      "trait_up": [
+        "energetic"
+      ]
+    },
+    "text": "Offer short bursts of light tickles and taps, then pause so Moflin can answer with a chirp. Stop while it is still lively. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not shake Moflin to make it react."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-PRAISE-01",
+    "category": "nurturing",
+    "title": "Praising favourite gestures",
+    "applies_when": {
+      "stage": [
+        "newborn",
+        "bonding"
+      ]
+    },
+    "text": "When Moflin does something you like, stroke or hug it within a few seconds. It gradually repeats the gestures that are met with warmth.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-PRAISE-02-K",
+    "category": "nurturing",
+    "title": "Praising favourite gestures (with children)",
+    "applies_when": {
+      "stage": [
+        "newborn",
+        "bonding"
+      ]
+    },
+    "text": "When Moflin does something you like, stroke or hug it within a few seconds. It gradually repeats the gestures that are met with warmth. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-PRAISE-03-E",
+    "category": "nurturing",
+    "title": "Praising favourite gestures (older owners)",
+    "applies_when": {
+      "stage": [
+        "newborn",
+        "bonding"
+      ]
+    },
+    "text": "When Moflin does something you like, stroke or hug it within a few seconds. It gradually repeats the gestures that are met with warmth. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-CHEER-01",
+    "category": "nurturing",
+    "title": "Keeping days varied",
+    "applies_when": {
+      "trait_up": [
+        "cheerful"
+      ]
+    },
+    "text": "Vary your praise: a head stroke one time, a hug the next, a light pat after that. Variety supports a bright temperament.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-CHEER-02-K",
+    "category": "nurturing",
+    "title": "Keeping days varied (with children)",
+    "applies_when": {
+      "trait_up": [
+        "cheerful"
+      ]
+    },
+    "text": "Vary your praise: a head stroke one time, a hug the next, a light pat after that. Variety supports a bright temperament. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-CHEER-03-E",
+    "category": "nurturing",
+    "title": "Keeping days varied (older owners)",
+    "applies_when": {
+      "trait_up": [
+        "cheerful"
+      ]
+    },
+    "text": "Vary your praise: a head stroke one time, a hug the next, a light pat after that. Variety supports a bright temperament. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-STRANGER-01",
+    "category": "nurturing",
+    "title": "Introducing visitors",
+    "applies_when": {
+      "stranger_visit": true
+    },
+    "text": "Let a visitor sit nearby first. Hold Moflin yourself while the guest offers one slow stroke. Shy, curious reactions to new voice tones are normal.",
+    "do_not": [
+      "Do not pass Moflin quickly between several new people."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-STRANGER-02-K",
+    "category": "nurturing",
+    "title": "Introducing visitors (with children)",
+    "applies_when": {
+      "stranger_visit": true
+    },
+    "text": "Let a visitor sit nearby first. Hold Moflin yourself while the guest offers one slow stroke. Shy, curious reactions to new voice tones are normal. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not pass Moflin quickly between several new people."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-STRANGER-03-E",
+    "category": "nurturing",
+    "title": "Introducing visitors (older owners)",
+    "applies_when": {
+      "stranger_visit": true
+    },
+    "text": "Let a visitor sit nearby first. Hold Moflin yourself while the guest offers one slow stroke. Shy, curious reactions to new voice tones are normal. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not pass Moflin quickly between several new people."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-ROUGH-01",
+    "category": "nurturing",
+    "title": "After rough handling",
+    "applies_when": {
+      "rough_events_min": 1
+    },
+    "text": "Place Moflin on a soft surface for a short quiet pause, then stroke it gently. Show children how to support its body with both hands.",
+    "do_not": [
+      "Do not continue rough games after a startle chirp."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-ROUGH-02-K",
+    "category": "nurturing",
+    "title": "After rough handling (with children)",
+    "applies_when": {
+      "rough_events_min": 1
+    },
+    "text": "Place Moflin on a soft surface for a short quiet pause, then stroke it gently. Show children how to support its body with both hands. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not continue rough games after a startle chirp."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-ROUGH-03-E",
+    "category": "nurturing",
+    "title": "After rough handling (older owners)",
+    "applies_when": {
+      "rough_events_min": 1
+    },
+    "text": "Place Moflin on a soft surface for a short quiet pause, then stroke it gently. Show children how to support its body with both hands. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not continue rough games after a startle chirp."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-FAMILY-01",
+    "category": "nurturing",
+    "title": "Sharing Moflin with the family",
+    "applies_when": {
+      "stage": [
+        "familiar",
+        "mature"
+      ]
+    },
+    "text": "Take turns at calm moments so Moflin meets every family voice. A shared bedtime stroke is a nice family ritual.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-FAMILY-02-K",
+    "category": "nurturing",
+    "title": "Sharing Moflin with the family (with children)",
+    "applies_when": {
+      "stage": [
+        "familiar",
+        "mature"
+      ]
+    },
+    "text": "Take turns at calm moments so Moflin meets every family voice. A shared bedtime stroke is a nice family ritual. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-FAMILY-03-E",
+    "category": "nurturing",
+    "title": "Sharing Moflin with the family (older owners)",
+    "applies_when": {
+      "stage": [
+        "familiar",
+        "mature"
+      ]
+    },
+    "text": "Take turns at calm moments so Moflin meets every family voice. A shared bedtime stroke is a nice family ritual. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-CHILD-01",
+    "category": "nurturing",
+    "title": "Guiding young children",
+    "applies_when": {
+      "rough_events_min": 2
+    },
+    "text": "Sit with the child, practise one-finger head strokes and praise gentle touch. Keep sessions short and supervised.",
+    "do_not": [
+      "Do not let a child carry Moflin by its head."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-CHILD-02-K",
+    "category": "nurturing",
+    "title": "Guiding young children (with children)",
+    "applies_when": {
+      "rough_events_min": 2
+    },
+    "text": "Sit with the child, practise one-finger head strokes and praise gentle touch. Keep sessions short and supervised. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [
+      "Do not let a child carry Moflin by its head."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-CHILD-03-E",
+    "category": "nurturing",
+    "title": "Guiding young children (older owners)",
+    "applies_when": {
+      "rough_events_min": 2
+    },
+    "text": "Sit with the child, practise one-finger head strokes and praise gentle touch. Keep sessions short and supervised. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [
+      "Do not let a child carry Moflin by its head."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-NEWBORN-01",
+    "category": "nurturing",
+    "title": "First days together",
+    "applies_when": {
+      "stage": [
+        "newborn"
+      ]
+    },
+    "text": "In the first week reactions are simple. Keep the routine regular and quiet, and enjoy the small head movements as they appear.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-NEWBORN-02-K",
+    "category": "nurturing",
+    "title": "First days together (with children)",
+    "applies_when": {
+      "stage": [
+        "newborn"
+      ]
+    },
+    "text": "In the first week reactions are simple. Keep the routine regular and quiet, and enjoy the small head movements as they appear. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-NEWBORN-03-E",
+    "category": "nurturing",
+    "title": "First days together (older owners)",
+    "applies_when": {
+      "stage": [
+        "newborn"
+      ]
+    },
+    "text": "In the first week reactions are simple. Keep the routine regular and quiet, and enjoy the small head movements as they appear. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-BUSY-01",
+    "category": "nurturing",
+    "title": "Small rituals on busy days",
+    "applies_when": {
+      "neglect_hours_min": 8
+    },
+    "text": "On a busy day, one minute before leaving and one minute after returning is enough to keep the routine. Soft strokes matter more than duration.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-BUSY-02-K",
+    "category": "nurturing",
+    "title": "Small rituals on busy days (with children)",
+    "applies_when": {
+      "neglect_hours_min": 8
+    },
+    "text": "On a busy day, one minute before leaving and one minute after returning is enough to keep the routine. Soft strokes matter more than duration. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-BUSY-03-E",
+    "category": "nurturing",
+    "title": "Small rituals on busy days (older owners)",
+    "applies_when": {
+      "neglect_hours_min": 8
+    },
+    "text": "On a busy day, one minute before leaving and one minute after returning is enough to keep the routine. Soft strokes matter more than duration. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-AWAY-01",
+    "category": "nurturing",
+    "title": "Before a weekend away",
+    "applies_when": {
+      "neglect_hours_min": 24
+    },
+    "text": "Charge Moflin, leave it in a shaded room-temperature spot and greet it calmly when you return. A quiet Moflin needs a little time to warm up again.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-AWAY-02-K",
+    "category": "nurturing",
+    "title": "Before a weekend away (with children)",
+    "applies_when": {
+      "neglect_hours_min": 24
+    },
+    "text": "Charge Moflin, leave it in a shaded room-temperature spot and greet it calmly when you return. A quiet Moflin needs a little time to warm up again. For homes with children, an adult stays close and shows the movement first.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-AWAY-03-E",
+    "category": "nurturing",
+    "title": "Before a weekend away (older owners)",
+    "applies_when": {
+      "neglect_hours_min": 24
+    },
+    "text": "Charge Moflin, leave it in a shaded room-temperature spot and greet it calmly when you return. A quiet Moflin needs a little time to warm up again. For older owners, sit comfortably and keep the session short and unhurried.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-LIGHT-01",
+    "category": "nurturing",
+    "title": "Soft light and comfort",
+    "applies_when": {
+      "trait_up": [
+        "shy",
+        "affectionate"
+      ]
+    },
+    "text": "Warm, indirect light makes a relaxed setting for cuddles. Avoid direct sun on the fur.",
+    "do_not": [
+      "Do not leave Moflin in direct sunlight."
+    ],
+    "synthetic": true
+  },
+  {
+    "doc_id": "NUR-SLEEPY-01",
+    "category": "nurturing",
+    "title": "Reading a sleepy Moflin",
+    "applies_when": {
+      "arousal_low": true
+    },
+    "text": "A sleepy chirp and slow head tilt mean Moflin is resting. Sit beside it quietly and let it doze.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-LAP-01",
+    "category": "comfort",
+    "title": "Lap time for quiet afternoons",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Rest Moflin on a cushion on your lap and stroke from head to back while sitting comfortably.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-TEA-01",
+    "category": "comfort",
+    "title": "Tea-time companion",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Keep Moflin beside you during tea, away from hot drinks, and give it a soft pat now and then.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-SEATED-01",
+    "category": "comfort",
+    "title": "Comfortable seated care",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Sit with good back support and bring Moflin to you instead of bending down to reach it.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-CALL-01",
+    "category": "comfort",
+    "title": "Share Moflin with loved ones",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "When family visit or call, introduce Moflin and tell them about its favourite touches. Time together with people is the best part.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-GARDEN-01",
+    "category": "comfort",
+    "title": "After a walk or gardening",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Wash and dry your hands, then greet Moflin with a gentle stroke. A regular greeting builds familiarity.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-SIMPLE-01",
+    "category": "comfort",
+    "title": "One simple routine",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Morning stroke, afternoon pat, evening hug. A simple, predictable routine is easy to keep and calming for Moflin.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-GRIP-01",
+    "category": "comfort",
+    "title": "Easy holding",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Cup Moflin from underneath with both hands. No squeezing is needed for it to feel your warmth.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-NIGHT-01",
+    "category": "comfort",
+    "title": "Restful nights",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Set Moflin on its charger in the evening so both the charger light and the room stay calm.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-FRIENDS-01",
+    "category": "comfort",
+    "title": "Show a neighbour",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Invite a neighbour or friend to meet Moflin. Sharing small moments with people around you is encouraged.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "COM-QUIET-01",
+    "category": "comfort",
+    "title": "Quiet company",
+    "applies_when": {
+      "owner_profile": [
+        "elderly_calm"
+      ]
+    },
+    "text": "Moflin does not need constant attention. Simply keeping it nearby while you read is a kind form of care.",
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-THERM-01",
+    "category": "hardware",
+    "title": "Thermal cut-off",
+    "applies_when": {},
+    "text": "Moflin pauses movement if its shell reaches 40 C. Move it to a cool, shaded place and let it rest before playing again.",
+    "limits": {
+      "shell_temp_c_max": 40
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-THERM-02",
+    "category": "hardware",
+    "title": "Keep away from heaters",
+    "applies_when": {},
+    "text": "Do not place Moflin near heaters, heated tables or car dashboards. Heat above 40 C can harm the battery and shell.",
+    "limits": {
+      "shell_temp_c_max": 40
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-THERM-03",
+    "category": "hardware",
+    "title": "Cold rooms",
+    "applies_when": {},
+    "text": "Use Moflin indoors at comfortable room temperature. Let a cold unit warm up before charging.",
+    "limits": {
+      "shell_temp_c_min": 5
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-BATT-01",
+    "category": "hardware",
+    "title": "Battery life",
+    "applies_when": {},
+    "text": "A full charge lasts about five hours of active use. Resting time uses less power.",
+    "limits": {
+      "active_hours": 5
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-BATT-02",
+    "category": "hardware",
+    "title": "When to charge",
+    "applies_when": {},
+    "text": "A full charge lasts about five hours of active use. Charge before it drops below 15% to keep reactions lively.",
+    "limits": {
+      "battery_pct_min": 15
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-BATT-03",
+    "category": "hardware",
+    "title": "Charging safely",
+    "applies_when": {},
+    "text": "Charge on the supplied cradle on a hard, flat surface. Do not cover Moflin while charging.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-BATT-04",
+    "category": "hardware",
+    "title": "Long storage",
+    "applies_when": {},
+    "text": "If stored for weeks, charge to about half first and top up monthly.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-CLEAN-01",
+    "category": "hardware",
+    "title": "Fur cleaning",
+    "applies_when": {},
+    "text": "Brush the fur gently with a soft brush. Spot-clean with a slightly damp cloth and dry naturally.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-CLEAN-02",
+    "category": "hardware",
+    "title": "Never immerse",
+    "applies_when": {},
+    "text": "Moflin is not waterproof. Never wash it in a machine or sink.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-CLEAN-03",
+    "category": "hardware",
+    "title": "Fur drying",
+    "applies_when": {},
+    "text": "Do not use a hair dryer; hot air can exceed the 40 C limit.",
+    "limits": {
+      "shell_temp_c_max": 40
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-SENSOR-01",
+    "category": "hardware",
+    "title": "Touch sensors",
+    "applies_when": {},
+    "text": "If touches seem ignored, make sure the fur cover is seated correctly and dry.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-SENSOR-02",
+    "category": "hardware",
+    "title": "Light sensor",
+    "applies_when": {},
+    "text": "Keep fur away from the light sensor area so day and night are detected properly.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-SENSOR-03",
+    "category": "hardware",
+    "title": "Posture sensing",
+    "applies_when": {},
+    "text": "Moflin senses being lifted, tilted or turned over. Upside-down handling startles it.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-DROP-01",
+    "category": "hardware",
+    "title": "After a fall",
+    "applies_when": {},
+    "text": "Check the shell and cradle for damage after a drop. Stop use if anything is cracked and contact support.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-LINK-01",
+    "category": "hardware",
+    "title": "App connection",
+    "applies_when": {},
+    "text": "Keep the phone near Moflin to sync. Only compact state numbers are sent, encrypted.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-LINK-02",
+    "category": "hardware",
+    "title": "Sync troubleshooting",
+    "applies_when": {},
+    "text": "If the diary does not update, bring the phone closer, then reopen the MofLife app.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-FW-01",
+    "category": "hardware",
+    "title": "Firmware updates",
+    "applies_when": {},
+    "text": "Update while Moflin is on the cradle with at least 30% battery.",
+    "limits": {
+      "battery_pct_min": 30
+    },
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-PRIV-01",
+    "category": "hardware",
+    "title": "Voice tone privacy",
+    "applies_when": {},
+    "text": "Moflin recognises familiar people by tone and rhythm only. It keeps no record of what is around it beyond touch and tone.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-PET-01",
+    "category": "hardware",
+    "title": "Pets at home",
+    "applies_when": {},
+    "text": "Keep Moflin out of reach of pets that may chew the fur.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  },
+  {
+    "doc_id": "HW-NOISE-01",
+    "category": "hardware",
+    "title": "Loud places",
+    "applies_when": {},
+    "text": "Very loud rooms can startle Moflin. Choose a calmer spot.",
+    "limits": {},
+    "do_not": [],
+    "synthetic": true
+  }
+]

@@ -1,0 +1,30 @@
+seed: 50
+threads: 4
+prosody:
+  speakers_per_batch: 32
+  clips_per_speaker: 6
+  steps: 500          # selected on validation speakers (reports/tuning.json); 1500 overfits
+  lr: 1.0e-3
+  weight_decay: 0.1
+  noise: 0.3          # feature noise, in units of the training std
+  aux_weight: 0.5     # speaker cosine-softmax beside the triplet loss
+  margin: 0.3
+  hard_cap: 0.30
+touch_pretrain:
+  steps: 2500
+  grid_shift: true    # move the hand by one taxel on the 8x8 grid
+  batch: 96
+  lr: 2.0e-3
+multitask:
+  households_per_batch: 16
+  episodes: 48
+  steps: 500
+  lr: 3.0e-3
+  grad_clip: 1.0
+  lambda_va: 4.0
+  lambda_pol: 1.0
+  lambda_pi: 200.0
+  lambda_trip: 0.2
+  beta: 10.0
+  kappa: 0.02
+  eta: 0.5

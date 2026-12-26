@@ -1,0 +1,67 @@
+[
+ {
+  "name": "tone: selected config",
+  "kind": "tone",
+  "eer": 0.06775793650793652,
+  "min_dcf": 0.6395502645502652,
+  "mean_cosine": 0.04957375302910805,
+  "seconds": 44
+ },
+ {
+  "name": "tone: margin 0.5",
+  "kind": "tone",
+  "eer": 0.07589285714285714,
+  "min_dcf": 0.6750000000000003,
+  "mean_cosine": 0.052237797528505325,
+  "seconds": 30
+ },
+ {
+  "name": "tone: no hard cap (100%)",
+  "kind": "tone",
+  "eer": 0.06775793650793652,
+  "min_dcf": 0.6395502645502652,
+  "mean_cosine": 0.04957375302910805,
+  "seconds": 31
+ },
+ {
+  "name": "tone: triplet only (no cosine-softmax)",
+  "kind": "tone",
+  "eer": 0.09907407407407409,
+  "min_dcf": 0.7728174603174598,
+  "mean_cosine": 0.03589163348078728,
+  "seconds": 27
+ },
+ {
+  "name": "baseline",
+  "kind": "multitask",
+  "va_mae": 0.08070694655179977,
+  "policy_ce": 1.1329748630523682,
+  "macro_f1": 0.6467918326233525,
+  "daily_kl_mean": 0.0011049754684790969,
+  "daily_kl_max": 0.03557927906513214,
+  "js_day50": 0.057868506759405136,
+  "seconds": 486
+ },
+ {
+  "name": "concat (no cross-attention)",
+  "kind": "multitask",
+  "va_mae": 0.0783177986741066,
+  "policy_ce": 1.1096951961517334,
+  "macro_f1": 0.6401018144610908,
+  "daily_kl_mean": 0.001028162892907858,
+  "daily_kl_max": 0.04244920611381531,
+  "js_day50": 0.058141082525253296,
+  "seconds": 412
+ },
+ {
+  "name": "no familiarity input",
+  "kind": "multitask",
+  "va_mae": 0.08282257616519928,
+  "policy_ce": 1.195504069328308,
+  "macro_f1": 0.6398725391780922,
+  "daily_kl_mean": 0.0010844473727047443,
+  "daily_kl_max": 0.03353796899318695,
+  "js_day50": 0.047864120453596115,
+  "seconds": 459
+ }
+]

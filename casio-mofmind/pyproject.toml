@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casio-mofmind"
+version = "1.0.0"
+description = "Multimodal affective engine and privacy-bounded companion agent for Moflin"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy", "pandas>=2", "pyarrow", "pandera", "opensmile", "librosa", "soundfile",
+  "torch>=2", "onnx", "onnxruntime", "onnxscript", "scikit-learn",
+  "faiss-cpu", "rank-bm25", "sentence-transformers", "langgraph",
+  "pydantic>=2", "cryptography", "fastapi", "uvicorn", "sse-starlette", "structlog", "httpx",
+  "pyyaml", "matplotlib",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+dev = ["pytest", "pytest-asyncio", "pytest-cov", "pytest-benchmark", "hypothesis", "ruff", "mypy",
+       "pandas-stubs", "types-PyYAML", "pre-commit", "python-pptx"]
+
+[tool.setuptools.packages.find]
+include = ["mofmind*"]
+
+[tool.ruff]
+line-length = 110
+extend-exclude = ["notebooks"]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/make_manuals.py" = ["E501"]
+"scripts/make_eval_sets.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+ignore_missing_imports = true
+warn_unused_ignores = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.coverage.run]
+source = ["mofmind"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 80

@@ -1,0 +1,142 @@
+[
+ {
+  "kind": "tone",
+  "name": "triplet, 1500 steps (first run)",
+  "steps": 1500,
+  "noise": 0.02,
+  "wd": 0.01,
+  "aux": 0.0,
+  "val_eer": 0.11299603174603175,
+  "val_min_dcf": 0.7703703703703707
+ },
+ {
+  "kind": "tone",
+  "name": "triplet, 500 steps",
+  "steps": 500,
+  "noise": 0.02,
+  "wd": 0.01,
+  "aux": 0.0,
+  "val_eer": 0.09444444444444444,
+  "val_min_dcf": 0.712235449735449
+ },
+ {
+  "kind": "tone",
+  "name": "triplet, noise 0.3, wd 0.1",
+  "steps": 1500,
+  "noise": 0.3,
+  "wd": 0.1,
+  "aux": 0.0,
+  "val_eer": 0.12407407407407409,
+  "val_min_dcf": 0.869113756613756
+ },
+ {
+  "kind": "tone",
+  "name": "triplet + speaker cosine-softmax",
+  "steps": 1500,
+  "noise": 0.02,
+  "wd": 0.01,
+  "aux": 0.5,
+  "val_eer": 0.09923941798941799,
+  "val_min_dcf": 0.8315476190476186
+ },
+ {
+  "kind": "tone",
+  "name": "triplet + cosine-softmax, noise 0.3",
+  "steps": 1500,
+  "noise": 0.3,
+  "wd": 0.1,
+  "aux": 0.5,
+  "val_eer": 0.10201719576719576,
+  "val_min_dcf": 0.8483465608465607
+ },
+ {
+  "kind": "tone",
+  "name": "triplet + cosine-softmax, 500 steps, noise 0.3",
+  "steps": 500,
+  "noise": 0.3,
+  "wd": 0.1,
+  "aux": 0.5,
+  "val_eer": 0.08349867724867724,
+  "val_min_dcf": 0.7118386243386251
+ },
+ {
+  "kind": "touch",
+  "name": "temporal conv (blueprint), 700 steps",
+  "steps": 700,
+  "variant": "temporal",
+  "val_macro_f1": 0.6255258241357083,
+  "seconds": 58
+ },
+ {
+  "kind": "touch",
+  "name": "temporal conv (blueprint), 2000 steps",
+  "steps": 2000,
+  "variant": "temporal",
+  "val_macro_f1": 0.6787594824684376,
+  "seconds": 84
+ },
+ {
+  "kind": "tone",
+  "name": "cosine-softmax 0.5, 300 steps, noise 0.3",
+  "steps": 300,
+  "noise": 0.3,
+  "wd": 0.1,
+  "aux": 0.5,
+  "val_eer": 0.0841269841269841,
+  "val_min_dcf": 0.7082671957671957
+ },
+ {
+  "kind": "tone",
+  "name": "cosine-softmax 1.0, 500 steps, noise 0.3",
+  "steps": 500,
+  "noise": 0.3,
+  "wd": 0.1,
+  "aux": 1.0,
+  "val_eer": 0.08690476190476187,
+  "val_min_dcf": 0.6964285714285724
+ },
+ {
+  "kind": "tone",
+  "name": "cosine-softmax 0.5, 800 steps, noise 0.3",
+  "steps": 800,
+  "noise": 0.3,
+  "wd": 0.1,
+  "aux": 0.5,
+  "val_eer": 0.09259259259259257,
+  "val_min_dcf": 0.7711640211640214
+ },
+ {
+  "kind": "tone",
+  "name": "cosine-softmax 0.5, 500 steps, noise 0.6",
+  "steps": 500,
+  "noise": 0.6,
+  "wd": 0.1,
+  "aux": 0.5,
+  "val_eer": 0.08723544973544972,
+  "val_min_dcf": 0.7400132275132273
+ },
+ {
+  "kind": "touch",
+  "name": "spatial 2-D conv + temporal conv, 1200 steps",
+  "steps": 1200,
+  "variant": "spatial",
+  "val_macro_f1": 0.7026668704500587,
+  "seconds": 414
+ },
+ {
+  "kind": "touch",
+  "name": "temporal conv (blueprint), 6000 steps",
+  "steps": 6000,
+  "variant": "temporal",
+  "val_macro_f1": 0.6563202789120389,
+  "seconds": 289
+ },
+ {
+  "kind": "touch",
+  "name": "spatial + temporal conv, grid-shift augmentation, 2500 steps",
+  "steps": 2500,
+  "variant": "spatial",
+  "val_macro_f1": 0.7077440146888828,
+  "seconds": 781
+ }
+]

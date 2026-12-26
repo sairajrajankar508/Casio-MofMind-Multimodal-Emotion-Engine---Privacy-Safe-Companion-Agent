@@ -1,0 +1,47 @@
+{
+ "machine": "AMD64 Family 23 Model 17 Stepping 0, AuthenticAMD / Python 3.14.8",
+ "end_to_end": {
+  "households": 20,
+  "concurrency": 50,
+  "first_token_p95_s": 5.094064550014446,
+  "approved_p95_s": 5.093867775007675,
+  "device_step_p95_ms": 2.7644,
+  "device_steps": 2611,
+  "enrolment_ms": 97.61289999005385
+ },
+ "onnx_fp32": {
+  "p50_ms": 1.6959,
+  "p95_ms": 2.086925,
+  "p99_ms": 2.441613
+ },
+ "onnx_int8": {
+  "p50_ms": 7.567399999999999,
+  "p95_ms": 10.94144,
+  "p99_ms": 13.752506
+ },
+ "ble": {
+  "messages": 200,
+  "p50_ms": 173.7448000058066,
+  "p95_ms": 298.67497999512125,
+  "chunks_sent": 3056,
+  "chunks_lost": 57,
+  "parity_repairs": 35,
+  "retries": 5
+ },
+ "bus": {
+  "throughput_msg_s": 57497.98110391807,
+  "stuck_published": 8,
+  "stuck_dropped": 32,
+  "stuck_seconds": 0.9220070999872405
+ },
+ "replay": {
+  "episodes_streamed": 115665,
+  "peak_python_mb": 0.5089588165283203
+ },
+ "memory": {
+  "slots_bytes_per_object": 120.437584,
+  "slots_getsizeof": 80,
+  "dict_bytes_per_object": 160.440064,
+  "dict_getsizeof": 168
+ }
+}
