@@ -63,5 +63,27 @@
   "daily_kl_max": 0.03353796899318695,
   "js_day50": 0.047864120453596115,
   "seconds": 459
+ },
+ {
+  "name": "no KL budget",
+  "kind": "multitask",
+  "va_mae": 0.08067602664232254,
+  "policy_ce": 1.1331374645233154,
+  "macro_f1": 0.6467918326233525,
+  "daily_kl_mean": 0.0011146517936140299,
+  "daily_kl_max": 0.036121249198913574,
+  "js_day50": 0.05790647119283676,
+  "seconds": 485
+ },
+ {
+  "name": "Transformer instead of GRU",
+  "kind": "multitask",
+  "va_mae": 0.08891947567462921,
+  "policy_ce": 1.1652520895004272,
+  "macro_f1": 0.6432279572938596,
+  "daily_kl_mean": 0.00090531085152179,
+  "daily_kl_max": 0.055198535323143005,
+  "js_day50": 0.07319638878107071,
+  "seconds": 456
  }
 ]
